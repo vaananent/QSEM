@@ -1,0 +1,946 @@
+"vuosi","toimiala","alue","N"
+2015,"A","KOKO MAA",71867
+2015,"A","Espoo",175
+2015,"A","Helsinki",479
+2015,"A","Kauniainen",11
+2015,"A","Vantaa",295
+2015,"B","KOKO MAA",5294
+2015,"B","Espoo",28
+2015,"B","Helsinki",10
+2015,"B","Kauniainen",0
+2015,"B","Vantaa",62
+2015,"C","KOKO MAA",288991
+2015,"C","Espoo",12106
+2015,"C","Helsinki",16367
+2015,"C","Kauniainen",23
+2015,"C","Vantaa",12466
+2015,"D","KOKO MAA",11616
+2015,"D","Espoo",1387
+2015,"D","Helsinki",1723
+2015,"D","Kauniainen",0
+2015,"D","Vantaa",340
+2015,"E","KOKO MAA",10657
+2015,"E","Espoo",369
+2015,"E","Helsinki",797
+2015,"E","Kauniainen",1
+2015,"E","Vantaa",747
+2015,"F","KOKO MAA",146368
+2015,"F","Espoo",5572
+2015,"F","Helsinki",18508
+2015,"F","Kauniainen",42
+2015,"F","Vantaa",9630
+2015,"G","KOKO MAA",262265
+2015,"G","Espoo",19184
+2015,"G","Helsinki",38848
+2015,"G","Kauniainen",159
+2015,"G","Vantaa",22230
+2015,"H","KOKO MAA",128884
+2015,"H","Espoo",4016
+2015,"H","Helsinki",18186
+2015,"H","Kauniainen",19
+2015,"H","Vantaa",17069
+2015,"I","KOKO MAA",83120
+2015,"I","Espoo",3282
+2015,"I","Helsinki",17741
+2015,"I","Kauniainen",66
+2015,"I","Vantaa",4094
+2015,"J","KOKO MAA",88032
+2015,"J","Espoo",10868
+2015,"J","Helsinki",36433
+2015,"J","Kauniainen",35
+2015,"J","Vantaa",1957
+2015,"K","KOKO MAA",44234
+2015,"K","Espoo",2867
+2015,"K","Helsinki",18946
+2015,"K","Kauniainen",37
+2015,"K","Vantaa",891
+2015,"L","KOKO MAA",21237
+2015,"L","Espoo",1024
+2015,"L","Helsinki",5381
+2015,"L","Kauniainen",21
+2015,"L","Vantaa",676
+2015,"M","KOKO MAA",130128
+2015,"M","Espoo",11677
+2015,"M","Helsinki",37431
+2015,"M","Kauniainen",135
+2015,"M","Vantaa",5429
+2015,"N","KOKO MAA",156931
+2015,"N","Espoo",9267
+2015,"N","Helsinki",31290
+2015,"N","Kauniainen",158
+2015,"N","Vantaa",10547
+2015,"O","KOKO MAA",114062
+2015,"O","Espoo",2873
+2015,"O","Helsinki",28054
+2015,"O","Kauniainen",106
+2015,"O","Vantaa",4397
+2015,"P","KOKO MAA",159839
+2015,"P","Espoo",9890
+2015,"P","Helsinki",24242
+2015,"P","Kauniainen",414
+2015,"P","Vantaa",4002
+2015,"Q","KOKO MAA",384808
+2015,"Q","Espoo",14503
+2015,"Q","Helsinki",53053
+2015,"Q","Kauniainen",804
+2015,"Q","Vantaa",9775
+2015,"R","KOKO MAA",43815
+2015,"R","Espoo",3115
+2015,"R","Helsinki",11015
+2015,"R","Kauniainen",91
+2015,"R","Vantaa",1646
+2015,"S","KOKO MAA",65449
+2015,"S","Espoo",2133
+2015,"S","Helsinki",15605
+2015,"S","Kauniainen",149
+2015,"S","Vantaa",2315
+2015,"T","KOKO MAA",11299
+2015,"T","Espoo",516
+2015,"T","Helsinki",1381
+2015,"T","Kauniainen",19
+2015,"T","Vantaa",355
+2015,"U","KOKO MAA",545
+2015,"U","Espoo",33
+2015,"U","Helsinki",434
+2015,"U","Kauniainen",1
+2015,"U","Vantaa",14
+2016,"A","KOKO MAA",68601
+2016,"A","Espoo",152
+2016,"A","Helsinki",452
+2016,"A","Kauniainen",11
+2016,"A","Vantaa",295
+2016,"B","KOKO MAA",5568
+2016,"B","Espoo",39
+2016,"B","Helsinki",15
+2016,"B","Kauniainen",0
+2016,"B","Vantaa",60
+2016,"C","KOKO MAA",287710
+2016,"C","Espoo",10875
+2016,"C","Helsinki",16356
+2016,"C","Kauniainen",23
+2016,"C","Vantaa",12422
+2016,"D","KOKO MAA",11750
+2016,"D","Espoo",1401
+2016,"D","Helsinki",2006
+2016,"D","Kauniainen",0
+2016,"D","Vantaa",346
+2016,"E","KOKO MAA",10893
+2016,"E","Espoo",319
+2016,"E","Helsinki",974
+2016,"E","Kauniainen",2
+2016,"E","Vantaa",703
+2016,"F","KOKO MAA",154607
+2016,"F","Espoo",5897
+2016,"F","Helsinki",19689
+2016,"F","Kauniainen",47
+2016,"F","Vantaa",10338
+2016,"G","KOKO MAA",261510
+2016,"G","Espoo",19335
+2016,"G","Helsinki",38257
+2016,"G","Kauniainen",134
+2016,"G","Vantaa",22553
+2016,"H","KOKO MAA",127607
+2016,"H","Espoo",3903
+2016,"H","Helsinki",18392
+2016,"H","Kauniainen",16
+2016,"H","Vantaa",16804
+2016,"I","KOKO MAA",84619
+2016,"I","Espoo",3397
+2016,"I","Helsinki",18696
+2016,"I","Kauniainen",73
+2016,"I","Vantaa",4095
+2016,"J","KOKO MAA",90420
+2016,"J","Espoo",11870
+2016,"J","Helsinki",37185
+2016,"J","Kauniainen",31
+2016,"J","Vantaa",1896
+2016,"K","KOKO MAA",44575
+2016,"K","Espoo",3057
+2016,"K","Helsinki",19276
+2016,"K","Kauniainen",36
+2016,"K","Vantaa",883
+2016,"L","KOKO MAA",21395
+2016,"L","Espoo",1049
+2016,"L","Helsinki",5445
+2016,"L","Kauniainen",15
+2016,"L","Vantaa",698
+2016,"M","KOKO MAA",132816
+2016,"M","Espoo",11335
+2016,"M","Helsinki",39307
+2016,"M","Kauniainen",145
+2016,"M","Vantaa",5455
+2016,"N","KOKO MAA",166478
+2016,"N","Espoo",9786
+2016,"N","Helsinki",33584
+2016,"N","Kauniainen",163
+2016,"N","Vantaa",10790
+2016,"O","KOKO MAA",113364
+2016,"O","Espoo",2897
+2016,"O","Helsinki",28087
+2016,"O","Kauniainen",113
+2016,"O","Vantaa",4363
+2016,"P","KOKO MAA",156423
+2016,"P","Espoo",9721
+2016,"P","Helsinki",24025
+2016,"P","Kauniainen",422
+2016,"P","Vantaa",3971
+2016,"Q","KOKO MAA",387212
+2016,"Q","Espoo",14831
+2016,"Q","Helsinki",54141
+2016,"Q","Kauniainen",765
+2016,"Q","Vantaa",9887
+2016,"R","KOKO MAA",44661
+2016,"R","Espoo",3095
+2016,"R","Helsinki",11099
+2016,"R","Kauniainen",89
+2016,"R","Vantaa",1800
+2016,"S","KOKO MAA",65103
+2016,"S","Espoo",2130
+2016,"S","Helsinki",15467
+2016,"S","Kauniainen",156
+2016,"S","Vantaa",2161
+2016,"T","KOKO MAA",12308
+2016,"T","Espoo",544
+2016,"T","Helsinki",1425
+2016,"T","Kauniainen",22
+2016,"T","Vantaa",379
+2016,"U","KOKO MAA",572
+2016,"U","Espoo",26
+2016,"U","Helsinki",476
+2016,"U","Kauniainen",1
+2016,"U","Vantaa",15
+2017,"A","KOKO MAA",66572
+2017,"A","Espoo",156
+2017,"A","Helsinki",439
+2017,"A","Kauniainen",8
+2017,"A","Vantaa",301
+2017,"B","KOKO MAA",5858
+2017,"B","Espoo",26
+2017,"B","Helsinki",15
+2017,"B","Kauniainen",0
+2017,"B","Vantaa",126
+2017,"C","KOKO MAA",298183
+2017,"C","Espoo",10806
+2017,"C","Helsinki",16941
+2017,"C","Kauniainen",28
+2017,"C","Vantaa",12709
+2017,"D","KOKO MAA",11747
+2017,"D","Espoo",1547
+2017,"D","Helsinki",1949
+2017,"D","Kauniainen",0
+2017,"D","Vantaa",315
+2017,"E","KOKO MAA",11192
+2017,"E","Espoo",288
+2017,"E","Helsinki",1100
+2017,"E","Kauniainen",0
+2017,"E","Vantaa",652
+2017,"F","KOKO MAA",163278
+2017,"F","Espoo",6366
+2017,"F","Helsinki",20513
+2017,"F","Kauniainen",30
+2017,"F","Vantaa",11159
+2017,"G","KOKO MAA",261530
+2017,"G","Espoo",19857
+2017,"G","Helsinki",37902
+2017,"G","Kauniainen",122
+2017,"G","Vantaa",23399
+2017,"H","KOKO MAA",129099
+2017,"H","Espoo",3640
+2017,"H","Helsinki",18379
+2017,"H","Kauniainen",13
+2017,"H","Vantaa",18335
+2017,"I","KOKO MAA",88391
+2017,"I","Espoo",3825
+2017,"I","Helsinki",19261
+2017,"I","Kauniainen",131
+2017,"I","Vantaa",4452
+2017,"J","KOKO MAA",94708
+2017,"J","Espoo",12913
+2017,"J","Helsinki",38398
+2017,"J","Kauniainen",34
+2017,"J","Vantaa",2100
+2017,"K","KOKO MAA",44865
+2017,"K","Espoo",2870
+2017,"K","Helsinki",20306
+2017,"K","Kauniainen",34
+2017,"K","Vantaa",879
+2017,"L","KOKO MAA",21840
+2017,"L","Espoo",1112
+2017,"L","Helsinki",5888
+2017,"L","Kauniainen",24
+2017,"L","Vantaa",629
+2017,"M","KOKO MAA",136999
+2017,"M","Espoo",11658
+2017,"M","Helsinki",40989
+2017,"M","Kauniainen",144
+2017,"M","Vantaa",5773
+2017,"N","KOKO MAA",173654
+2017,"N","Espoo",10253
+2017,"N","Helsinki",33397
+2017,"N","Kauniainen",166
+2017,"N","Vantaa",11387
+2017,"O","KOKO MAA",115065
+2017,"O","Espoo",2991
+2017,"O","Helsinki",28969
+2017,"O","Kauniainen",134
+2017,"O","Vantaa",4295
+2017,"P","KOKO MAA",158031
+2017,"P","Espoo",10105
+2017,"P","Helsinki",23909
+2017,"P","Kauniainen",416
+2017,"P","Vantaa",4126
+2017,"Q","KOKO MAA",394236
+2017,"Q","Espoo",15235
+2017,"Q","Helsinki",55290
+2017,"Q","Kauniainen",756
+2017,"Q","Vantaa",10729
+2017,"R","KOKO MAA",46177
+2017,"R","Espoo",2784
+2017,"R","Helsinki",12321
+2017,"R","Kauniainen",75
+2017,"R","Vantaa",1479
+2017,"S","KOKO MAA",65123
+2017,"S","Espoo",2179
+2017,"S","Helsinki",15750
+2017,"S","Kauniainen",143
+2017,"S","Vantaa",2095
+2017,"T","KOKO MAA",11366
+2017,"T","Espoo",504
+2017,"T","Helsinki",1319
+2017,"T","Kauniainen",15
+2017,"T","Vantaa",326
+2017,"U","KOKO MAA",332
+2017,"U","Espoo",33
+2017,"U","Helsinki",229
+2017,"U","Kauniainen",1
+2017,"U","Vantaa",15
+2018,"A","KOKO MAA",65159
+2018,"A","Espoo",162
+2018,"A","Helsinki",388
+2018,"A","Kauniainen",7
+2018,"A","Vantaa",299
+2018,"B","KOKO MAA",6184
+2018,"B","Espoo",17
+2018,"B","Helsinki",10
+2018,"B","Kauniainen",1
+2018,"B","Vantaa",152
+2018,"C","KOKO MAA",304161
+2018,"C","Espoo",10961
+2018,"C","Helsinki",17392
+2018,"C","Kauniainen",33
+2018,"C","Vantaa",13070
+2018,"D","KOKO MAA",11523
+2018,"D","Espoo",1507
+2018,"D","Helsinki",1929
+2018,"D","Kauniainen",0
+2018,"D","Vantaa",329
+2018,"E","KOKO MAA",11383
+2018,"E","Espoo",247
+2018,"E","Helsinki",1133
+2018,"E","Kauniainen",0
+2018,"E","Vantaa",704
+2018,"F","KOKO MAA",167861
+2018,"F","Espoo",6965
+2018,"F","Helsinki",21443
+2018,"F","Kauniainen",31
+2018,"F","Vantaa",11814
+2018,"G","KOKO MAA",262475
+2018,"G","Espoo",19953
+2018,"G","Helsinki",38352
+2018,"G","Kauniainen",178
+2018,"G","Vantaa",23747
+2018,"H","KOKO MAA",131026
+2018,"H","Espoo",3225
+2018,"H","Helsinki",18529
+2018,"H","Kauniainen",16
+2018,"H","Vantaa",19561
+2018,"I","KOKO MAA",89385
+2018,"I","Espoo",3723
+2018,"I","Helsinki",19287
+2018,"I","Kauniainen",115
+2018,"I","Vantaa",4532
+2018,"J","KOKO MAA",99217
+2018,"J","Espoo",13562
+2018,"J","Helsinki",40471
+2018,"J","Kauniainen",37
+2018,"J","Vantaa",2377
+2018,"K","KOKO MAA",44851
+2018,"K","Espoo",3208
+2018,"K","Helsinki",20290
+2018,"K","Kauniainen",40
+2018,"K","Vantaa",882
+2018,"L","KOKO MAA",22169
+2018,"L","Espoo",1191
+2018,"L","Helsinki",5975
+2018,"L","Kauniainen",20
+2018,"L","Vantaa",706
+2018,"M","KOKO MAA",142294
+2018,"M","Espoo",12312
+2018,"M","Helsinki",43173
+2018,"M","Kauniainen",158
+2018,"M","Vantaa",5917
+2018,"N","KOKO MAA",184727
+2018,"N","Espoo",10738
+2018,"N","Helsinki",35967
+2018,"N","Kauniainen",157
+2018,"N","Vantaa",12553
+2018,"O","KOKO MAA",114361
+2018,"O","Espoo",2912
+2018,"O","Helsinki",29351
+2018,"O","Kauniainen",119
+2018,"O","Vantaa",4076
+2018,"P","KOKO MAA",159081
+2018,"P","Espoo",10364
+2018,"P","Helsinki",24005
+2018,"P","Kauniainen",408
+2018,"P","Vantaa",4179
+2018,"Q","KOKO MAA",402751
+2018,"Q","Espoo",15495
+2018,"Q","Helsinki",56854
+2018,"Q","Kauniainen",781
+2018,"Q","Vantaa",11088
+2018,"R","KOKO MAA",46991
+2018,"R","Espoo",2961
+2018,"R","Helsinki",12691
+2018,"R","Kauniainen",79
+2018,"R","Vantaa",1561
+2018,"S","KOKO MAA",64209
+2018,"S","Espoo",2255
+2018,"S","Helsinki",15948
+2018,"S","Kauniainen",119
+2018,"S","Vantaa",2123
+2018,"T","KOKO MAA",11598
+2018,"T","Espoo",448
+2018,"T","Helsinki",1241
+2018,"T","Kauniainen",14
+2018,"T","Vantaa",337
+2018,"U","KOKO MAA",317
+2018,"U","Espoo",33
+2018,"U","Helsinki",210
+2018,"U","Kauniainen",2
+2018,"U","Vantaa",18
+2019,"A","KOKO MAA",63657
+2019,"A","Espoo",169
+2019,"A","Helsinki",369
+2019,"A","Kauniainen",13
+2019,"A","Vantaa",284
+2019,"B","KOKO MAA",5983
+2019,"B","Espoo",12
+2019,"B","Helsinki",17
+2019,"B","Kauniainen",0
+2019,"B","Vantaa",120
+2019,"C","KOKO MAA",297502
+2019,"C","Espoo",11144
+2019,"C","Helsinki",17464
+2019,"C","Kauniainen",35
+2019,"C","Vantaa",13466
+2019,"D","KOKO MAA",11987
+2019,"D","Espoo",1582
+2019,"D","Helsinki",2006
+2019,"D","Kauniainen",0
+2019,"D","Vantaa",436
+2019,"E","KOKO MAA",11474
+2019,"E","Espoo",222
+2019,"E","Helsinki",1116
+2019,"E","Kauniainen",0
+2019,"E","Vantaa",668
+2019,"F","KOKO MAA",165380
+2019,"F","Espoo",7216
+2019,"F","Helsinki",21723
+2019,"F","Kauniainen",26
+2019,"F","Vantaa",11959
+2019,"G","KOKO MAA",261132
+2019,"G","Espoo",20114
+2019,"G","Helsinki",38533
+2019,"G","Kauniainen",170
+2019,"G","Vantaa",22911
+2019,"H","KOKO MAA",131267
+2019,"H","Espoo",3167
+2019,"H","Helsinki",18893
+2019,"H","Kauniainen",14
+2019,"H","Vantaa",19964
+2019,"I","KOKO MAA",89981
+2019,"I","Espoo",4055
+2019,"I","Helsinki",18823
+2019,"I","Kauniainen",121
+2019,"I","Vantaa",4939
+2019,"J","KOKO MAA",101771
+2019,"J","Espoo",14074
+2019,"J","Helsinki",41436
+2019,"J","Kauniainen",37
+2019,"J","Vantaa",2327
+2019,"K","KOKO MAA",44653
+2019,"K","Espoo",2942
+2019,"K","Helsinki",20764
+2019,"K","Kauniainen",46
+2019,"K","Vantaa",863
+2019,"L","KOKO MAA",23050
+2019,"L","Espoo",1284
+2019,"L","Helsinki",5977
+2019,"L","Kauniainen",25
+2019,"L","Vantaa",751
+2019,"M","KOKO MAA",144719
+2019,"M","Espoo",12638
+2019,"M","Helsinki",43548
+2019,"M","Kauniainen",161
+2019,"M","Vantaa",6093
+2019,"N","KOKO MAA",179679
+2019,"N","Espoo",10050
+2019,"N","Helsinki",35038
+2019,"N","Kauniainen",152
+2019,"N","Vantaa",12689
+2019,"O","KOKO MAA",116442
+2019,"O","Espoo",3035
+2019,"O","Helsinki",30581
+2019,"O","Kauniainen",120
+2019,"O","Vantaa",3757
+2019,"P","KOKO MAA",164209
+2019,"P","Espoo",11743
+2019,"P","Helsinki",24578
+2019,"P","Kauniainen",381
+2019,"P","Vantaa",4472
+2019,"Q","KOKO MAA",407427
+2019,"Q","Espoo",15974
+2019,"Q","Helsinki",57713
+2019,"Q","Kauniainen",820
+2019,"Q","Vantaa",11836
+2019,"R","KOKO MAA",45517
+2019,"R","Espoo",2703
+2019,"R","Helsinki",12755
+2019,"R","Kauniainen",94
+2019,"R","Vantaa",1633
+2019,"S","KOKO MAA",63691
+2019,"S","Espoo",2265
+2019,"S","Helsinki",15774
+2019,"S","Kauniainen",136
+2019,"S","Vantaa",2120
+2019,"T","KOKO MAA",8403
+2019,"T","Espoo",331
+2019,"T","Helsinki",790
+2019,"T","Kauniainen",8
+2019,"T","Vantaa",246
+2019,"U","KOKO MAA",416
+2019,"U","Espoo",0
+2019,"U","Helsinki",389
+2019,"U","Kauniainen",0
+2019,"U","Vantaa",0
+2020,"A","KOKO MAA",60770
+2020,"A","Espoo",157
+2020,"A","Helsinki",314
+2020,"A","Kauniainen",5
+2020,"A","Vantaa",269
+2020,"B","KOKO MAA",6266
+2020,"B","Espoo",5
+2020,"B","Helsinki",88
+2020,"B","Kauniainen",0
+2020,"B","Vantaa",123
+2020,"C","KOKO MAA",278417
+2020,"C","Espoo",11252
+2020,"C","Helsinki",17107
+2020,"C","Kauniainen",32
+2020,"C","Vantaa",12739
+2020,"D","KOKO MAA",12049
+2020,"D","Espoo",1617
+2020,"D","Helsinki",2067
+2020,"D","Kauniainen",0
+2020,"D","Vantaa",426
+2020,"E","KOKO MAA",11587
+2020,"E","Espoo",213
+2020,"E","Helsinki",1154
+2020,"E","Kauniainen",0
+2020,"E","Vantaa",639
+2020,"F","KOKO MAA",160207
+2020,"F","Espoo",7118
+2020,"F","Helsinki",20625
+2020,"F","Kauniainen",49
+2020,"F","Vantaa",12030
+2020,"G","KOKO MAA",251242
+2020,"G","Espoo",18949
+2020,"G","Helsinki",37048
+2020,"G","Kauniainen",136
+2020,"G","Vantaa",21651
+2020,"H","KOKO MAA",115120
+2020,"H","Espoo",2783
+2020,"H","Helsinki",16589
+2020,"H","Kauniainen",17
+2020,"H","Vantaa",14392
+2020,"I","KOKO MAA",70998
+2020,"I","Espoo",3286
+2020,"I","Helsinki",12454
+2020,"I","Kauniainen",90
+2020,"I","Vantaa",3213
+2020,"J","KOKO MAA",103146
+2020,"J","Espoo",13408
+2020,"J","Helsinki",43764
+2020,"J","Kauniainen",26
+2020,"J","Vantaa",2217
+2020,"K","KOKO MAA",44328
+2020,"K","Espoo",2838
+2020,"K","Helsinki",21114
+2020,"K","Kauniainen",37
+2020,"K","Vantaa",755
+2020,"L","KOKO MAA",22695
+2020,"L","Espoo",1299
+2020,"L","Helsinki",6038
+2020,"L","Kauniainen",25
+2020,"L","Vantaa",765
+2020,"M","KOKO MAA",140681
+2020,"M","Espoo",12791
+2020,"M","Helsinki",42616
+2020,"M","Kauniainen",167
+2020,"M","Vantaa",5783
+2020,"N","KOKO MAA",163766
+2020,"N","Espoo",8848
+2020,"N","Helsinki",30811
+2020,"N","Kauniainen",141
+2020,"N","Vantaa",11003
+2020,"O","KOKO MAA",119151
+2020,"O","Espoo",3011
+2020,"O","Helsinki",31998
+2020,"O","Kauniainen",109
+2020,"O","Vantaa",3701
+2020,"P","KOKO MAA",164586
+2020,"P","Espoo",11968
+2020,"P","Helsinki",24434
+2020,"P","Kauniainen",391
+2020,"P","Vantaa",4440
+2020,"Q","KOKO MAA",416275
+2020,"Q","Espoo",16097
+2020,"Q","Helsinki",56958
+2020,"Q","Kauniainen",811
+2020,"Q","Vantaa",11460
+2020,"R","KOKO MAA",40005
+2020,"R","Espoo",2338
+2020,"R","Helsinki",10922
+2020,"R","Kauniainen",88
+2020,"R","Vantaa",1447
+2020,"S","KOKO MAA",60548
+2020,"S","Espoo",2107
+2020,"S","Helsinki",15290
+2020,"S","Kauniainen",122
+2020,"S","Vantaa",1931
+2020,"T","KOKO MAA",9235
+2020,"T","Espoo",352
+2020,"T","Helsinki",837
+2020,"T","Kauniainen",10
+2020,"T","Vantaa",254
+2020,"U","KOKO MAA",497
+2020,"U","Espoo",0
+2020,"U","Helsinki",467
+2020,"U","Kauniainen",0
+2020,"U","Vantaa",0
+2021,"A","KOKO MAA",60899
+2021,"A","Espoo",155
+2021,"A","Helsinki",380
+2021,"A","Kauniainen",6
+2021,"A","Vantaa",298
+2021,"B","KOKO MAA",6498
+2021,"B","Espoo",14
+2021,"B","Helsinki",60
+2021,"B","Kauniainen",0
+2021,"B","Vantaa",131
+2021,"C","KOKO MAA",302923
+2021,"C","Espoo",11970
+2021,"C","Helsinki",18096
+2021,"C","Kauniainen",36
+2021,"C","Vantaa",13445
+2021,"D","KOKO MAA",12658
+2021,"D","Espoo",1685
+2021,"D","Helsinki",2166
+2021,"D","Kauniainen",0
+2021,"D","Vantaa",480
+2021,"E","KOKO MAA",11905
+2021,"E","Espoo",198
+2021,"E","Helsinki",1195
+2021,"E","Kauniainen",1
+2021,"E","Vantaa",627
+2021,"F","KOKO MAA",169150
+2021,"F","Espoo",7632
+2021,"F","Helsinki",21058
+2021,"F","Kauniainen",60
+2021,"F","Vantaa",12928
+2021,"G","KOKO MAA",257908
+2021,"G","Espoo",19679
+2021,"G","Helsinki",38149
+2021,"G","Kauniainen",139
+2021,"G","Vantaa",22839
+2021,"H","KOKO MAA",119363
+2021,"H","Espoo",2696
+2021,"H","Helsinki",17300
+2021,"H","Kauniainen",20
+2021,"H","Vantaa",16619
+2021,"I","KOKO MAA",80342
+2021,"I","Espoo",3823
+2021,"I","Helsinki",15039
+2021,"I","Kauniainen",90
+2021,"I","Vantaa",3608
+2021,"J","KOKO MAA",109551
+2021,"J","Espoo",14645
+2021,"J","Helsinki",46864
+2021,"J","Kauniainen",31
+2021,"J","Vantaa",2211
+2021,"K","KOKO MAA",44560
+2021,"K","Espoo",2990
+2021,"K","Helsinki",21366
+2021,"K","Kauniainen",15
+2021,"K","Vantaa",841
+2021,"L","KOKO MAA",24244
+2021,"L","Espoo",1364
+2021,"L","Helsinki",6626
+2021,"L","Kauniainen",30
+2021,"L","Vantaa",895
+2021,"M","KOKO MAA",148588
+2021,"M","Espoo",13505
+2021,"M","Helsinki",45386
+2021,"M","Kauniainen",183
+2021,"M","Vantaa",5922
+2021,"N","KOKO MAA",180563
+2021,"N","Espoo",9819
+2021,"N","Helsinki",33928
+2021,"N","Kauniainen",141
+2021,"N","Vantaa",11969
+2021,"O","KOKO MAA",111025
+2021,"O","Espoo",3183
+2021,"O","Helsinki",31922
+2021,"O","Kauniainen",100
+2021,"O","Vantaa",3822
+2021,"P","KOKO MAA",169400
+2021,"P","Espoo",12372
+2021,"P","Helsinki",24747
+2021,"P","Kauniainen",391
+2021,"P","Vantaa",4686
+2021,"Q","KOKO MAA",421494
+2021,"Q","Espoo",16385
+2021,"Q","Helsinki",57506
+2021,"Q","Kauniainen",809
+2021,"Q","Vantaa",12038
+2021,"R","KOKO MAA",44454
+2021,"R","Espoo",2771
+2021,"R","Helsinki",12174
+2021,"R","Kauniainen",92
+2021,"R","Vantaa",1537
+2021,"S","KOKO MAA",62832
+2021,"S","Espoo",2377
+2021,"S","Helsinki",15950
+2021,"S","Kauniainen",129
+2021,"S","Vantaa",2033
+2021,"T","KOKO MAA",7506
+2021,"T","Espoo",330
+2021,"T","Helsinki",660
+2021,"T","Kauniainen",10
+2021,"T","Vantaa",232
+2021,"U","KOKO MAA",455
+2021,"U","Espoo",0
+2021,"U","Helsinki",426
+2021,"U","Kauniainen",0
+2021,"U","Vantaa",0
+2022,"A","KOKO MAA",59445
+2022,"A","Espoo",143
+2022,"A","Helsinki",403
+2022,"A","Kauniainen",12
+2022,"A","Vantaa",302
+2022,"B","KOKO MAA",6210
+2022,"B","Espoo",10
+2022,"B","Helsinki",62
+2022,"B","Kauniainen",0
+2022,"B","Vantaa",127
+2022,"C","KOKO MAA",306963
+2022,"C","Espoo",13370
+2022,"C","Helsinki",18945
+2022,"C","Kauniainen",33
+2022,"C","Vantaa",13453
+2022,"D","KOKO MAA",12179
+2022,"D","Espoo",1653
+2022,"D","Helsinki",1955
+2022,"D","Kauniainen",0
+2022,"D","Vantaa",515
+2022,"E","KOKO MAA",12462
+2022,"E","Espoo",335
+2022,"E","Helsinki",971
+2022,"E","Kauniainen",1
+2022,"E","Vantaa",699
+2022,"F","KOKO MAA",171354
+2022,"F","Espoo",8107
+2022,"F","Helsinki",20883
+2022,"F","Kauniainen",60
+2022,"F","Vantaa",13678
+2022,"G","KOKO MAA",258725
+2022,"G","Espoo",19782
+2022,"G","Helsinki",38495
+2022,"G","Kauniainen",145
+2022,"G","Vantaa",23562
+2022,"H","KOKO MAA",121517
+2022,"H","Espoo",2806
+2022,"H","Helsinki",16842
+2022,"H","Kauniainen",24
+2022,"H","Vantaa",18772
+2022,"I","KOKO MAA",85862
+2022,"I","Espoo",4225
+2022,"I","Helsinki",17478
+2022,"I","Kauniainen",83
+2022,"I","Vantaa",4160
+2022,"J","KOKO MAA",115776
+2022,"J","Espoo",15544
+2022,"J","Helsinki",49592
+2022,"J","Kauniainen",44
+2022,"J","Vantaa",2102
+2022,"K","KOKO MAA",46308
+2022,"K","Espoo",3094
+2022,"K","Helsinki",22441
+2022,"K","Kauniainen",22
+2022,"K","Vantaa",835
+2022,"L","KOKO MAA",24944
+2022,"L","Espoo",1463
+2022,"L","Helsinki",6877
+2022,"L","Kauniainen",68
+2022,"L","Vantaa",852
+2022,"M","KOKO MAA",152752
+2022,"M","Espoo",13956
+2022,"M","Helsinki",46822
+2022,"M","Kauniainen",187
+2022,"M","Vantaa",6679
+2022,"N","KOKO MAA",186922
+2022,"N","Espoo",10128
+2022,"N","Helsinki",34651
+2022,"N","Kauniainen",139
+2022,"N","Vantaa",14314
+2022,"O","KOKO MAA",112586
+2022,"O","Espoo",3424
+2022,"O","Helsinki",32297
+2022,"O","Kauniainen",63
+2022,"O","Vantaa",4024
+2022,"P","KOKO MAA",173141
+2022,"P","Espoo",12677
+2022,"P","Helsinki",25337
+2022,"P","Kauniainen",397
+2022,"P","Vantaa",4799
+2022,"Q","KOKO MAA",429856
+2022,"Q","Espoo",16915
+2022,"Q","Helsinki",57447
+2022,"Q","Kauniainen",821
+2022,"Q","Vantaa",12522
+2022,"R","KOKO MAA",46255
+2022,"R","Espoo",2886
+2022,"R","Helsinki",12836
+2022,"R","Kauniainen",119
+2022,"R","Vantaa",1659
+2022,"S","KOKO MAA",62718
+2022,"S","Espoo",2386
+2022,"S","Helsinki",16158
+2022,"S","Kauniainen",128
+2022,"S","Vantaa",2109
+2022,"T","KOKO MAA",6608
+2022,"T","Espoo",314
+2022,"T","Helsinki",613
+2022,"T","Kauniainen",11
+2022,"T","Vantaa",187
+2022,"U","KOKO MAA",442
+2022,"U","Espoo",0
+2022,"U","Helsinki",409
+2022,"U","Kauniainen",0
+2022,"U","Vantaa",0
+2023,"A","KOKO MAA",58884
+2023,"A","Espoo",155
+2023,"A","Helsinki",417
+2023,"A","Kauniainen",10
+2023,"A","Vantaa",322
+2023,"B","KOKO MAA",6289
+2023,"B","Espoo",20
+2023,"B","Helsinki",84
+2023,"B","Kauniainen",0
+2023,"B","Vantaa",104
+2023,"C","KOKO MAA",298847
+2023,"C","Espoo",13699
+2023,"C","Helsinki",19018
+2023,"C","Kauniainen",37
+2023,"C","Vantaa",13866
+2023,"D","KOKO MAA",13097
+2023,"D","Espoo",1805
+2023,"D","Helsinki",2136
+2023,"D","Kauniainen",0
+2023,"D","Vantaa",512
+2023,"E","KOKO MAA",12786
+2023,"E","Espoo",425
+2023,"E","Helsinki",989
+2023,"E","Kauniainen",1
+2023,"E","Vantaa",675
+2023,"F","KOKO MAA",159251
+2023,"F","Espoo",7946
+2023,"F","Helsinki",19409
+2023,"F","Kauniainen",60
+2023,"F","Vantaa",12604
+2023,"G","KOKO MAA",255655
+2023,"G","Espoo",19735
+2023,"G","Helsinki",38239
+2023,"G","Kauniainen",151
+2023,"G","Vantaa",22835
+2023,"H","KOKO MAA",121672
+2023,"H","Espoo",2947
+2023,"H","Helsinki",16657
+2023,"H","Kauniainen",25
+2023,"H","Vantaa",19664
+2023,"I","KOKO MAA",88155
+2023,"I","Espoo",4206
+2023,"I","Helsinki",18535
+2023,"I","Kauniainen",83
+2023,"I","Vantaa",4405
+2023,"J","KOKO MAA",116293
+2023,"J","Espoo",15720
+2023,"J","Helsinki",49283
+2023,"J","Kauniainen",45
+2023,"J","Vantaa",2077
+2023,"K","KOKO MAA",48157
+2023,"K","Espoo",3348
+2023,"K","Helsinki",23459
+2023,"K","Kauniainen",25
+2023,"K","Vantaa",857
+2023,"L","KOKO MAA",25273
+2023,"L","Espoo",1417
+2023,"L","Helsinki",7300
+2023,"L","Kauniainen",60
+2023,"L","Vantaa",902
+2023,"M","KOKO MAA",151933
+2023,"M","Espoo",13905
+2023,"M","Helsinki",47629
+2023,"M","Kauniainen",184
+2023,"M","Vantaa",6373
+2023,"N","KOKO MAA",182410
+2023,"N","Espoo",10397
+2023,"N","Helsinki",33413
+2023,"N","Kauniainen",171
+2023,"N","Vantaa",14107
+2023,"O","KOKO MAA",116676
+2023,"O","Espoo",3612
+2023,"O","Helsinki",33159
+2023,"O","Kauniainen",54
+2023,"O","Vantaa",4331
+2023,"P","KOKO MAA",176491
+2023,"P","Espoo",13079
+2023,"P","Helsinki",26283
+2023,"P","Kauniainen",453
+2023,"P","Vantaa",4959
+2023,"Q","KOKO MAA",438115
+2023,"Q","Espoo",17694
+2023,"Q","Helsinki",59458
+2023,"Q","Kauniainen",870
+2023,"Q","Vantaa",13131
+2023,"R","KOKO MAA",46572
+2023,"R","Espoo",2894
+2023,"R","Helsinki",12825
+2023,"R","Kauniainen",124
+2023,"R","Vantaa",1766
+2023,"S","KOKO MAA",63707
+2023,"S","Espoo",2479
+2023,"S","Helsinki",16321
+2023,"S","Kauniainen",140
+2023,"S","Vantaa",2221
+2023,"T","KOKO MAA",6040
+2023,"T","Espoo",317
+2023,"T","Helsinki",583
+2023,"T","Kauniainen",7
+2023,"T","Vantaa",200
+2023,"U","KOKO MAA",481
+2023,"U","Espoo",0
+2023,"U","Helsinki",434
+2023,"U","Kauniainen",0
+2023,"U","Vantaa",0

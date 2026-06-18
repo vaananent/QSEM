@@ -1,0 +1,946 @@
+﻿vuosi;toimiala;alue;N
+2015;A;KOKO MAA;71867
+;;Espoo;175
+;;Helsinki;479
+;;Kauniainen;11
+;;Vantaa;295
+;B;KOKO MAA;5294
+;;Espoo;28
+;;Helsinki;10
+;;Kauniainen;0
+;;Vantaa;62
+;C;KOKO MAA;288991
+;;Espoo;12106
+;;Helsinki;16367
+;;Kauniainen;23
+;;Vantaa;12466
+;D;KOKO MAA;11616
+;;Espoo;1387
+;;Helsinki;1723
+;;Kauniainen;0
+;;Vantaa;340
+;E;KOKO MAA;10657
+;;Espoo;369
+;;Helsinki;797
+;;Kauniainen;1
+;;Vantaa;747
+;F;KOKO MAA;146368
+;;Espoo;5572
+;;Helsinki;18508
+;;Kauniainen;42
+;;Vantaa;9630
+;G;KOKO MAA;262265
+;;Espoo;19184
+;;Helsinki;38848
+;;Kauniainen;159
+;;Vantaa;22230
+;H;KOKO MAA;128884
+;;Espoo;4016
+;;Helsinki;18186
+;;Kauniainen;19
+;;Vantaa;17069
+;I;KOKO MAA;83120
+;;Espoo;3282
+;;Helsinki;17741
+;;Kauniainen;66
+;;Vantaa;4094
+;J;KOKO MAA;88032
+;;Espoo;10868
+;;Helsinki;36433
+;;Kauniainen;35
+;;Vantaa;1957
+;K;KOKO MAA;44234
+;;Espoo;2867
+;;Helsinki;18946
+;;Kauniainen;37
+;;Vantaa;891
+;L;KOKO MAA;21237
+;;Espoo;1024
+;;Helsinki;5381
+;;Kauniainen;21
+;;Vantaa;676
+;M;KOKO MAA;130128
+;;Espoo;11677
+;;Helsinki;37431
+;;Kauniainen;135
+;;Vantaa;5429
+;N;KOKO MAA;156931
+;;Espoo;9267
+;;Helsinki;31290
+;;Kauniainen;158
+;;Vantaa;10547
+;O;KOKO MAA;114062
+;;Espoo;2873
+;;Helsinki;28054
+;;Kauniainen;106
+;;Vantaa;4397
+;P;KOKO MAA;159839
+;;Espoo;9890
+;;Helsinki;24242
+;;Kauniainen;414
+;;Vantaa;4002
+;Q;KOKO MAA;384808
+;;Espoo;14503
+;;Helsinki;53053
+;;Kauniainen;804
+;;Vantaa;9775
+;R;KOKO MAA;43815
+;;Espoo;3115
+;;Helsinki;11015
+;;Kauniainen;91
+;;Vantaa;1646
+;S;KOKO MAA;65449
+;;Espoo;2133
+;;Helsinki;15605
+;;Kauniainen;149
+;;Vantaa;2315
+;T;KOKO MAA;11299
+;;Espoo;516
+;;Helsinki;1381
+;;Kauniainen;19
+;;Vantaa;355
+;U;KOKO MAA;545
+;;Espoo;33
+;;Helsinki;434
+;;Kauniainen;1
+;;Vantaa;14
+2016;A;KOKO MAA;68601
+;;Espoo;152
+;;Helsinki;452
+;;Kauniainen;11
+;;Vantaa;295
+;B;KOKO MAA;5568
+;;Espoo;39
+;;Helsinki;15
+;;Kauniainen;0
+;;Vantaa;60
+;C;KOKO MAA;287710
+;;Espoo;10875
+;;Helsinki;16356
+;;Kauniainen;23
+;;Vantaa;12422
+;D;KOKO MAA;11750
+;;Espoo;1401
+;;Helsinki;2006
+;;Kauniainen;0
+;;Vantaa;346
+;E;KOKO MAA;10893
+;;Espoo;319
+;;Helsinki;974
+;;Kauniainen;2
+;;Vantaa;703
+;F;KOKO MAA;154607
+;;Espoo;5897
+;;Helsinki;19689
+;;Kauniainen;47
+;;Vantaa;10338
+;G;KOKO MAA;261510
+;;Espoo;19335
+;;Helsinki;38257
+;;Kauniainen;134
+;;Vantaa;22553
+;H;KOKO MAA;127607
+;;Espoo;3903
+;;Helsinki;18392
+;;Kauniainen;16
+;;Vantaa;16804
+;I;KOKO MAA;84619
+;;Espoo;3397
+;;Helsinki;18696
+;;Kauniainen;73
+;;Vantaa;4095
+;J;KOKO MAA;90420
+;;Espoo;11870
+;;Helsinki;37185
+;;Kauniainen;31
+;;Vantaa;1896
+;K;KOKO MAA;44575
+;;Espoo;3057
+;;Helsinki;19276
+;;Kauniainen;36
+;;Vantaa;883
+;L;KOKO MAA;21395
+;;Espoo;1049
+;;Helsinki;5445
+;;Kauniainen;15
+;;Vantaa;698
+;M;KOKO MAA;132816
+;;Espoo;11335
+;;Helsinki;39307
+;;Kauniainen;145
+;;Vantaa;5455
+;N;KOKO MAA;166478
+;;Espoo;9786
+;;Helsinki;33584
+;;Kauniainen;163
+;;Vantaa;10790
+;O;KOKO MAA;113364
+;;Espoo;2897
+;;Helsinki;28087
+;;Kauniainen;113
+;;Vantaa;4363
+;P;KOKO MAA;156423
+;;Espoo;9721
+;;Helsinki;24025
+;;Kauniainen;422
+;;Vantaa;3971
+;Q;KOKO MAA;387212
+;;Espoo;14831
+;;Helsinki;54141
+;;Kauniainen;765
+;;Vantaa;9887
+;R;KOKO MAA;44661
+;;Espoo;3095
+;;Helsinki;11099
+;;Kauniainen;89
+;;Vantaa;1800
+;S;KOKO MAA;65103
+;;Espoo;2130
+;;Helsinki;15467
+;;Kauniainen;156
+;;Vantaa;2161
+;T;KOKO MAA;12308
+;;Espoo;544
+;;Helsinki;1425
+;;Kauniainen;22
+;;Vantaa;379
+;U;KOKO MAA;572
+;;Espoo;26
+;;Helsinki;476
+;;Kauniainen;1
+;;Vantaa;15
+2017;A;KOKO MAA;66572
+;;Espoo;156
+;;Helsinki;439
+;;Kauniainen;8
+;;Vantaa;301
+;B;KOKO MAA;5858
+;;Espoo;26
+;;Helsinki;15
+;;Kauniainen;0
+;;Vantaa;126
+;C;KOKO MAA;298183
+;;Espoo;10806
+;;Helsinki;16941
+;;Kauniainen;28
+;;Vantaa;12709
+;D;KOKO MAA;11747
+;;Espoo;1547
+;;Helsinki;1949
+;;Kauniainen;0
+;;Vantaa;315
+;E;KOKO MAA;11192
+;;Espoo;288
+;;Helsinki;1100
+;;Kauniainen;0
+;;Vantaa;652
+;F;KOKO MAA;163278
+;;Espoo;6366
+;;Helsinki;20513
+;;Kauniainen;30
+;;Vantaa;11159
+;G;KOKO MAA;261530
+;;Espoo;19857
+;;Helsinki;37902
+;;Kauniainen;122
+;;Vantaa;23399
+;H;KOKO MAA;129099
+;;Espoo;3640
+;;Helsinki;18379
+;;Kauniainen;13
+;;Vantaa;18335
+;I;KOKO MAA;88391
+;;Espoo;3825
+;;Helsinki;19261
+;;Kauniainen;131
+;;Vantaa;4452
+;J;KOKO MAA;94708
+;;Espoo;12913
+;;Helsinki;38398
+;;Kauniainen;34
+;;Vantaa;2100
+;K;KOKO MAA;44865
+;;Espoo;2870
+;;Helsinki;20306
+;;Kauniainen;34
+;;Vantaa;879
+;L;KOKO MAA;21840
+;;Espoo;1112
+;;Helsinki;5888
+;;Kauniainen;24
+;;Vantaa;629
+;M;KOKO MAA;136999
+;;Espoo;11658
+;;Helsinki;40989
+;;Kauniainen;144
+;;Vantaa;5773
+;N;KOKO MAA;173654
+;;Espoo;10253
+;;Helsinki;33397
+;;Kauniainen;166
+;;Vantaa;11387
+;O;KOKO MAA;115065
+;;Espoo;2991
+;;Helsinki;28969
+;;Kauniainen;134
+;;Vantaa;4295
+;P;KOKO MAA;158031
+;;Espoo;10105
+;;Helsinki;23909
+;;Kauniainen;416
+;;Vantaa;4126
+;Q;KOKO MAA;394236
+;;Espoo;15235
+;;Helsinki;55290
+;;Kauniainen;756
+;;Vantaa;10729
+;R;KOKO MAA;46177
+;;Espoo;2784
+;;Helsinki;12321
+;;Kauniainen;75
+;;Vantaa;1479
+;S;KOKO MAA;65123
+;;Espoo;2179
+;;Helsinki;15750
+;;Kauniainen;143
+;;Vantaa;2095
+;T;KOKO MAA;11366
+;;Espoo;504
+;;Helsinki;1319
+;;Kauniainen;15
+;;Vantaa;326
+;U;KOKO MAA;332
+;;Espoo;33
+;;Helsinki;229
+;;Kauniainen;1
+;;Vantaa;15
+2018;A;KOKO MAA;65159
+;;Espoo;162
+;;Helsinki;388
+;;Kauniainen;7
+;;Vantaa;299
+;B;KOKO MAA;6184
+;;Espoo;17
+;;Helsinki;10
+;;Kauniainen;1
+;;Vantaa;152
+;C;KOKO MAA;304161
+;;Espoo;10961
+;;Helsinki;17392
+;;Kauniainen;33
+;;Vantaa;13070
+;D;KOKO MAA;11523
+;;Espoo;1507
+;;Helsinki;1929
+;;Kauniainen;0
+;;Vantaa;329
+;E;KOKO MAA;11383
+;;Espoo;247
+;;Helsinki;1133
+;;Kauniainen;0
+;;Vantaa;704
+;F;KOKO MAA;167861
+;;Espoo;6965
+;;Helsinki;21443
+;;Kauniainen;31
+;;Vantaa;11814
+;G;KOKO MAA;262475
+;;Espoo;19953
+;;Helsinki;38352
+;;Kauniainen;178
+;;Vantaa;23747
+;H;KOKO MAA;131026
+;;Espoo;3225
+;;Helsinki;18529
+;;Kauniainen;16
+;;Vantaa;19561
+;I;KOKO MAA;89385
+;;Espoo;3723
+;;Helsinki;19287
+;;Kauniainen;115
+;;Vantaa;4532
+;J;KOKO MAA;99217
+;;Espoo;13562
+;;Helsinki;40471
+;;Kauniainen;37
+;;Vantaa;2377
+;K;KOKO MAA;44851
+;;Espoo;3208
+;;Helsinki;20290
+;;Kauniainen;40
+;;Vantaa;882
+;L;KOKO MAA;22169
+;;Espoo;1191
+;;Helsinki;5975
+;;Kauniainen;20
+;;Vantaa;706
+;M;KOKO MAA;142294
+;;Espoo;12312
+;;Helsinki;43173
+;;Kauniainen;158
+;;Vantaa;5917
+;N;KOKO MAA;184727
+;;Espoo;10738
+;;Helsinki;35967
+;;Kauniainen;157
+;;Vantaa;12553
+;O;KOKO MAA;114361
+;;Espoo;2912
+;;Helsinki;29351
+;;Kauniainen;119
+;;Vantaa;4076
+;P;KOKO MAA;159081
+;;Espoo;10364
+;;Helsinki;24005
+;;Kauniainen;408
+;;Vantaa;4179
+;Q;KOKO MAA;402751
+;;Espoo;15495
+;;Helsinki;56854
+;;Kauniainen;781
+;;Vantaa;11088
+;R;KOKO MAA;46991
+;;Espoo;2961
+;;Helsinki;12691
+;;Kauniainen;79
+;;Vantaa;1561
+;S;KOKO MAA;64209
+;;Espoo;2255
+;;Helsinki;15948
+;;Kauniainen;119
+;;Vantaa;2123
+;T;KOKO MAA;11598
+;;Espoo;448
+;;Helsinki;1241
+;;Kauniainen;14
+;;Vantaa;337
+;U;KOKO MAA;317
+;;Espoo;33
+;;Helsinki;210
+;;Kauniainen;2
+;;Vantaa;18
+2019;A;KOKO MAA;63657
+;;Espoo;169
+;;Helsinki;369
+;;Kauniainen;13
+;;Vantaa;284
+;B;KOKO MAA;5983
+;;Espoo;12
+;;Helsinki;17
+;;Kauniainen;0
+;;Vantaa;120
+;C;KOKO MAA;297502
+;;Espoo;11144
+;;Helsinki;17464
+;;Kauniainen;35
+;;Vantaa;13466
+;D;KOKO MAA;11987
+;;Espoo;1582
+;;Helsinki;2006
+;;Kauniainen;0
+;;Vantaa;436
+;E;KOKO MAA;11474
+;;Espoo;222
+;;Helsinki;1116
+;;Kauniainen;0
+;;Vantaa;668
+;F;KOKO MAA;165380
+;;Espoo;7216
+;;Helsinki;21723
+;;Kauniainen;26
+;;Vantaa;11959
+;G;KOKO MAA;261132
+;;Espoo;20114
+;;Helsinki;38533
+;;Kauniainen;170
+;;Vantaa;22911
+;H;KOKO MAA;131267
+;;Espoo;3167
+;;Helsinki;18893
+;;Kauniainen;14
+;;Vantaa;19964
+;I;KOKO MAA;89981
+;;Espoo;4055
+;;Helsinki;18823
+;;Kauniainen;121
+;;Vantaa;4939
+;J;KOKO MAA;101771
+;;Espoo;14074
+;;Helsinki;41436
+;;Kauniainen;37
+;;Vantaa;2327
+;K;KOKO MAA;44653
+;;Espoo;2942
+;;Helsinki;20764
+;;Kauniainen;46
+;;Vantaa;863
+;L;KOKO MAA;23050
+;;Espoo;1284
+;;Helsinki;5977
+;;Kauniainen;25
+;;Vantaa;751
+;M;KOKO MAA;144719
+;;Espoo;12638
+;;Helsinki;43548
+;;Kauniainen;161
+;;Vantaa;6093
+;N;KOKO MAA;179679
+;;Espoo;10050
+;;Helsinki;35038
+;;Kauniainen;152
+;;Vantaa;12689
+;O;KOKO MAA;116442
+;;Espoo;3035
+;;Helsinki;30581
+;;Kauniainen;120
+;;Vantaa;3757
+;P;KOKO MAA;164209
+;;Espoo;11743
+;;Helsinki;24578
+;;Kauniainen;381
+;;Vantaa;4472
+;Q;KOKO MAA;407427
+;;Espoo;15974
+;;Helsinki;57713
+;;Kauniainen;820
+;;Vantaa;11836
+;R;KOKO MAA;45517
+;;Espoo;2703
+;;Helsinki;12755
+;;Kauniainen;94
+;;Vantaa;1633
+;S;KOKO MAA;63691
+;;Espoo;2265
+;;Helsinki;15774
+;;Kauniainen;136
+;;Vantaa;2120
+;T;KOKO MAA;8403
+;;Espoo;331
+;;Helsinki;790
+;;Kauniainen;8
+;;Vantaa;246
+;U;KOKO MAA;416
+;;Espoo;0
+;;Helsinki;389
+;;Kauniainen;0
+;;Vantaa;0
+2020;A;KOKO MAA;60770
+;;Espoo;157
+;;Helsinki;314
+;;Kauniainen;5
+;;Vantaa;269
+;B;KOKO MAA;6266
+;;Espoo;5
+;;Helsinki;88
+;;Kauniainen;0
+;;Vantaa;123
+;C;KOKO MAA;278417
+;;Espoo;11252
+;;Helsinki;17107
+;;Kauniainen;32
+;;Vantaa;12739
+;D;KOKO MAA;12049
+;;Espoo;1617
+;;Helsinki;2067
+;;Kauniainen;0
+;;Vantaa;426
+;E;KOKO MAA;11587
+;;Espoo;213
+;;Helsinki;1154
+;;Kauniainen;0
+;;Vantaa;639
+;F;KOKO MAA;160207
+;;Espoo;7118
+;;Helsinki;20625
+;;Kauniainen;49
+;;Vantaa;12030
+;G;KOKO MAA;251242
+;;Espoo;18949
+;;Helsinki;37048
+;;Kauniainen;136
+;;Vantaa;21651
+;H;KOKO MAA;115120
+;;Espoo;2783
+;;Helsinki;16589
+;;Kauniainen;17
+;;Vantaa;14392
+;I;KOKO MAA;70998
+;;Espoo;3286
+;;Helsinki;12454
+;;Kauniainen;90
+;;Vantaa;3213
+;J;KOKO MAA;103146
+;;Espoo;13408
+;;Helsinki;43764
+;;Kauniainen;26
+;;Vantaa;2217
+;K;KOKO MAA;44328
+;;Espoo;2838
+;;Helsinki;21114
+;;Kauniainen;37
+;;Vantaa;755
+;L;KOKO MAA;22695
+;;Espoo;1299
+;;Helsinki;6038
+;;Kauniainen;25
+;;Vantaa;765
+;M;KOKO MAA;140681
+;;Espoo;12791
+;;Helsinki;42616
+;;Kauniainen;167
+;;Vantaa;5783
+;N;KOKO MAA;163766
+;;Espoo;8848
+;;Helsinki;30811
+;;Kauniainen;141
+;;Vantaa;11003
+;O;KOKO MAA;119151
+;;Espoo;3011
+;;Helsinki;31998
+;;Kauniainen;109
+;;Vantaa;3701
+;P;KOKO MAA;164586
+;;Espoo;11968
+;;Helsinki;24434
+;;Kauniainen;391
+;;Vantaa;4440
+;Q;KOKO MAA;416275
+;;Espoo;16097
+;;Helsinki;56958
+;;Kauniainen;811
+;;Vantaa;11460
+;R;KOKO MAA;40005
+;;Espoo;2338
+;;Helsinki;10922
+;;Kauniainen;88
+;;Vantaa;1447
+;S;KOKO MAA;60548
+;;Espoo;2107
+;;Helsinki;15290
+;;Kauniainen;122
+;;Vantaa;1931
+;T;KOKO MAA;9235
+;;Espoo;352
+;;Helsinki;837
+;;Kauniainen;10
+;;Vantaa;254
+;U;KOKO MAA;497
+;;Espoo;0
+;;Helsinki;467
+;;Kauniainen;0
+;;Vantaa;0
+2021;A;KOKO MAA;60899
+;;Espoo;155
+;;Helsinki;380
+;;Kauniainen;6
+;;Vantaa;298
+;B;KOKO MAA;6498
+;;Espoo;14
+;;Helsinki;60
+;;Kauniainen;0
+;;Vantaa;131
+;C;KOKO MAA;302923
+;;Espoo;11970
+;;Helsinki;18096
+;;Kauniainen;36
+;;Vantaa;13445
+;D;KOKO MAA;12658
+;;Espoo;1685
+;;Helsinki;2166
+;;Kauniainen;0
+;;Vantaa;480
+;E;KOKO MAA;11905
+;;Espoo;198
+;;Helsinki;1195
+;;Kauniainen;1
+;;Vantaa;627
+;F;KOKO MAA;169150
+;;Espoo;7632
+;;Helsinki;21058
+;;Kauniainen;60
+;;Vantaa;12928
+;G;KOKO MAA;257908
+;;Espoo;19679
+;;Helsinki;38149
+;;Kauniainen;139
+;;Vantaa;22839
+;H;KOKO MAA;119363
+;;Espoo;2696
+;;Helsinki;17300
+;;Kauniainen;20
+;;Vantaa;16619
+;I;KOKO MAA;80342
+;;Espoo;3823
+;;Helsinki;15039
+;;Kauniainen;90
+;;Vantaa;3608
+;J;KOKO MAA;109551
+;;Espoo;14645
+;;Helsinki;46864
+;;Kauniainen;31
+;;Vantaa;2211
+;K;KOKO MAA;44560
+;;Espoo;2990
+;;Helsinki;21366
+;;Kauniainen;15
+;;Vantaa;841
+;L;KOKO MAA;24244
+;;Espoo;1364
+;;Helsinki;6626
+;;Kauniainen;30
+;;Vantaa;895
+;M;KOKO MAA;148588
+;;Espoo;13505
+;;Helsinki;45386
+;;Kauniainen;183
+;;Vantaa;5922
+;N;KOKO MAA;180563
+;;Espoo;9819
+;;Helsinki;33928
+;;Kauniainen;141
+;;Vantaa;11969
+;O;KOKO MAA;111025
+;;Espoo;3183
+;;Helsinki;31922
+;;Kauniainen;100
+;;Vantaa;3822
+;P;KOKO MAA;169400
+;;Espoo;12372
+;;Helsinki;24747
+;;Kauniainen;391
+;;Vantaa;4686
+;Q;KOKO MAA;421494
+;;Espoo;16385
+;;Helsinki;57506
+;;Kauniainen;809
+;;Vantaa;12038
+;R;KOKO MAA;44454
+;;Espoo;2771
+;;Helsinki;12174
+;;Kauniainen;92
+;;Vantaa;1537
+;S;KOKO MAA;62832
+;;Espoo;2377
+;;Helsinki;15950
+;;Kauniainen;129
+;;Vantaa;2033
+;T;KOKO MAA;7506
+;;Espoo;330
+;;Helsinki;660
+;;Kauniainen;10
+;;Vantaa;232
+;U;KOKO MAA;455
+;;Espoo;0
+;;Helsinki;426
+;;Kauniainen;0
+;;Vantaa;0
+2022;A;KOKO MAA;59445
+;;Espoo;143
+;;Helsinki;403
+;;Kauniainen;12
+;;Vantaa;302
+;B;KOKO MAA;6210
+;;Espoo;10
+;;Helsinki;62
+;;Kauniainen;0
+;;Vantaa;127
+;C;KOKO MAA;306963
+;;Espoo;13370
+;;Helsinki;18945
+;;Kauniainen;33
+;;Vantaa;13453
+;D;KOKO MAA;12179
+;;Espoo;1653
+;;Helsinki;1955
+;;Kauniainen;0
+;;Vantaa;515
+;E;KOKO MAA;12462
+;;Espoo;335
+;;Helsinki;971
+;;Kauniainen;1
+;;Vantaa;699
+;F;KOKO MAA;171354
+;;Espoo;8107
+;;Helsinki;20883
+;;Kauniainen;60
+;;Vantaa;13678
+;G;KOKO MAA;258725
+;;Espoo;19782
+;;Helsinki;38495
+;;Kauniainen;145
+;;Vantaa;23562
+;H;KOKO MAA;121517
+;;Espoo;2806
+;;Helsinki;16842
+;;Kauniainen;24
+;;Vantaa;18772
+;I;KOKO MAA;85862
+;;Espoo;4225
+;;Helsinki;17478
+;;Kauniainen;83
+;;Vantaa;4160
+;J;KOKO MAA;115776
+;;Espoo;15544
+;;Helsinki;49592
+;;Kauniainen;44
+;;Vantaa;2102
+;K;KOKO MAA;46308
+;;Espoo;3094
+;;Helsinki;22441
+;;Kauniainen;22
+;;Vantaa;835
+;L;KOKO MAA;24944
+;;Espoo;1463
+;;Helsinki;6877
+;;Kauniainen;68
+;;Vantaa;852
+;M;KOKO MAA;152752
+;;Espoo;13956
+;;Helsinki;46822
+;;Kauniainen;187
+;;Vantaa;6679
+;N;KOKO MAA;186922
+;;Espoo;10128
+;;Helsinki;34651
+;;Kauniainen;139
+;;Vantaa;14314
+;O;KOKO MAA;112586
+;;Espoo;3424
+;;Helsinki;32297
+;;Kauniainen;63
+;;Vantaa;4024
+;P;KOKO MAA;173141
+;;Espoo;12677
+;;Helsinki;25337
+;;Kauniainen;397
+;;Vantaa;4799
+;Q;KOKO MAA;429856
+;;Espoo;16915
+;;Helsinki;57447
+;;Kauniainen;821
+;;Vantaa;12522
+;R;KOKO MAA;46255
+;;Espoo;2886
+;;Helsinki;12836
+;;Kauniainen;119
+;;Vantaa;1659
+;S;KOKO MAA;62718
+;;Espoo;2386
+;;Helsinki;16158
+;;Kauniainen;128
+;;Vantaa;2109
+;T;KOKO MAA;6608
+;;Espoo;314
+;;Helsinki;613
+;;Kauniainen;11
+;;Vantaa;187
+;U;KOKO MAA;442
+;;Espoo;0
+;;Helsinki;409
+;;Kauniainen;0
+;;Vantaa;0
+2023;A;KOKO MAA;58884
+;;Espoo;155
+;;Helsinki;417
+;;Kauniainen;10
+;;Vantaa;322
+;B;KOKO MAA;6289
+;;Espoo;20
+;;Helsinki;84
+;;Kauniainen;0
+;;Vantaa;104
+;C;KOKO MAA;298847
+;;Espoo;13699
+;;Helsinki;19018
+;;Kauniainen;37
+;;Vantaa;13866
+;D;KOKO MAA;13097
+;;Espoo;1805
+;;Helsinki;2136
+;;Kauniainen;0
+;;Vantaa;512
+;E;KOKO MAA;12786
+;;Espoo;425
+;;Helsinki;989
+;;Kauniainen;1
+;;Vantaa;675
+;F;KOKO MAA;159251
+;;Espoo;7946
+;;Helsinki;19409
+;;Kauniainen;60
+;;Vantaa;12604
+;G;KOKO MAA;255655
+;;Espoo;19735
+;;Helsinki;38239
+;;Kauniainen;151
+;;Vantaa;22835
+;H;KOKO MAA;121672
+;;Espoo;2947
+;;Helsinki;16657
+;;Kauniainen;25
+;;Vantaa;19664
+;I;KOKO MAA;88155
+;;Espoo;4206
+;;Helsinki;18535
+;;Kauniainen;83
+;;Vantaa;4405
+;J;KOKO MAA;116293
+;;Espoo;15720
+;;Helsinki;49283
+;;Kauniainen;45
+;;Vantaa;2077
+;K;KOKO MAA;48157
+;;Espoo;3348
+;;Helsinki;23459
+;;Kauniainen;25
+;;Vantaa;857
+;L;KOKO MAA;25273
+;;Espoo;1417
+;;Helsinki;7300
+;;Kauniainen;60
+;;Vantaa;902
+;M;KOKO MAA;151933
+;;Espoo;13905
+;;Helsinki;47629
+;;Kauniainen;184
+;;Vantaa;6373
+;N;KOKO MAA;182410
+;;Espoo;10397
+;;Helsinki;33413
+;;Kauniainen;171
+;;Vantaa;14107
+;O;KOKO MAA;116676
+;;Espoo;3612
+;;Helsinki;33159
+;;Kauniainen;54
+;;Vantaa;4331
+;P;KOKO MAA;176491
+;;Espoo;13079
+;;Helsinki;26283
+;;Kauniainen;453
+;;Vantaa;4959
+;Q;KOKO MAA;438115
+;;Espoo;17694
+;;Helsinki;59458
+;;Kauniainen;870
+;;Vantaa;13131
+;R;KOKO MAA;46572
+;;Espoo;2894
+;;Helsinki;12825
+;;Kauniainen;124
+;;Vantaa;1766
+;S;KOKO MAA;63707
+;;Espoo;2479
+;;Helsinki;16321
+;;Kauniainen;140
+;;Vantaa;2221
+;T;KOKO MAA;6040
+;;Espoo;317
+;;Helsinki;583
+;;Kauniainen;7
+;;Vantaa;200
+;U;KOKO MAA;481
+;;Espoo;0
+;;Helsinki;434
+;;Kauniainen;0
+;;Vantaa;0
